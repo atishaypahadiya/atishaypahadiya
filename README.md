@@ -1,5 +1,6 @@
 Founder of [Second Humans](https://github.com/Second-Humans), an independent AI research lab. Data Science at San José State.
 
+- **[Trimates](https://atishaypahadiya.github.io/Trimates/)**: three verifiers for your web app.
 - **[neptune-fork](https://github.com/atishaypahadiya/neptune-fork)**: Le Verrier's 1846 prediction of Neptune, rebuilt from first principles. Fitted to his own 279 observations, its median lands 0.06° from the real planet, inside a 68% interval 4.2° wide.
 - **[Itten](https://github.com/atishaypahadiya/Itten)**: reads a design system an agent wrote and reports what fails.
 - **[Erlang](https://github.com/atishaypahadiya/Erlang)**: reads a Node.js service a coding agent wrote and reports where it will fail under load.
